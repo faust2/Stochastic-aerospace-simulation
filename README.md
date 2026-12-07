@@ -1,4 +1,4 @@
-# Stochastic Aerospace Simulation
+# Stochastic Aerospace/Missile Defence Simulation
 
 Independent technical portfolio project by Christopher Blaxland-Kay.
 
