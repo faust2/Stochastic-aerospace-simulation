@@ -1,0 +1,26 @@
+# Local simulation source, scenario inputs and detailed outputs
+/src/
+/config/
+/results/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local settings and credentials
+.env
+.env.*
+.vscode/
+.idea/
+*.pem
+*.key
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
